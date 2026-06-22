@@ -14,7 +14,7 @@ Bu proje, Python ve SQLite kullanılarak geliştirilmiş, kitap, üye ve ödün�
 
 1. Depoyu klonlayın:
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/yiigitfurkan/kutuphane-yonetim-sistemi
    cd kutuphane-yonetim-sistemi
    ```
 
