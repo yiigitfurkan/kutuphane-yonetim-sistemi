@@ -1,0 +1,4 @@
+# Standart Python kütüphaneleri (sqlite3, argparse, unittest) kullanılmıştır.
+# Harici bir bağımlılık bulunmamaktadır ancak test ve kod kalitesi araçları eklenebilir.
+
+pytest==7.4.3
